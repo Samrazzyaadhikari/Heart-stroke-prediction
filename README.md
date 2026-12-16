@@ -89,7 +89,7 @@ Model performance is evaluated using classification metrics to understand how ef
 1. Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Samrazzyaadhikari/Heart-stroke-prediction.git
 ```
 
 2. Navigate to the project folder:
