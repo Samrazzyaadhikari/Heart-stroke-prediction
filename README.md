@@ -48,7 +48,7 @@ Loaded the Heart Disease dataset using Pandas.
 - Handled missing or invalid data.
 - Checked duplicate records.
 
-### 3. 
+### 3
 - Analyzed numerical and categorical features.
 - Visualized feature distributions.
 - Explored relationships between features and the target variable.
