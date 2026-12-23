@@ -104,7 +104,8 @@ cd Heart-Disease-Prediction
 pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 ```
 
-4. 
+4. Launch Jupyter Notebook:
+
 ```bash
 jupyter notebook
 ```
